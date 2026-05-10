@@ -1,0 +1,16 @@
+{
+  "name": "VODOPOVERKA - Поверка счетчиков воды в Харькове",
+  "short_name": "VODOPOVERKA",
+  "description": "Профессиональная поверка счетчиков воды без снятия в Харькове",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
